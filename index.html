@@ -37,7 +37,7 @@ section{padding:76px 0}.section-head{text-align:center;margin:0 auto 38px;max-wi
 .quote{background:var(--wine);color:#fff;text-align:center;padding:58px 20px}.quote blockquote{max-width:800px;margin:auto;font-size:clamp(1.4rem,3vw,2.2rem);line-height:1.5}.quote p{color:#ead8d5;margin:12px 0 0}
 footer{background:#2f2428;color:#f5eee6;padding:35px 0;text-align:center}footer p{margin:5px;color:#d5c5c4;font-size:.9rem}
 [lang="ml"]{font-family:"Noto Serif Malayalam","Nirmala UI",Georgia,serif}
-.hidden{display:none!important}
+.hidden{display:none!important}.ml-only{display:none!important}html[lang="ml"] .en-only{display:none!important}html[lang="ml"] .ml-only{display:block!important}html[lang="en"] .ml-only{display:none!important}
 @media(max-width:760px){.nav{align-items:flex-start;flex-wrap:wrap}nav{order:3;width:100%;gap:12px;font-size:.8rem}.hero{padding:45px 0}.hero-grid,.about-grid,.book-grid,.award{grid-template-columns:1fr}.hero h1{font-size:clamp(2.15rem,8vw,3.5rem)}.portrait-frame{max-width:340px}.portrait{height:430px}.book-grid{max-width:500px}.book-cover{max-height:360px}.skills{grid-template-columns:repeat(2,1fr)}.gallery{grid-template-columns:repeat(2,1fr)}.gallery img{height:190px}section{padding:58px 0}}
 @media(max-width:420px){.skills{grid-template-columns:1fr 1fr}.gallery{grid-template-columns:1fr 1fr}.gallery img{height:155px}}
 </style>
@@ -46,7 +46,7 @@ footer{background:#2f2428;color:#f5eee6;padding:35px 0;text-align:center}footer 
 <header><div class="wrap nav">
   <a class="brand" href="#home">Varadha R.P. <small class="malayalam">വരദ</small></a>
   <nav>
-    <a href="#about">About</a><a href="#book">Book</a><a href="#achievements">Achievements</a><a href="#press-media">Press &amp; Media</a><a href="#talents">Talents</a><a href="#gallery">Gallery</a>
+    <a href="#about" data-en="About" data-ml="വരദയെക്കുറിച്ച്">About</a><a href="#book" data-en="Books" data-ml="പുസ്തകങ്ങൾ">Books</a><a href="#achievements" data-en="Awards" data-ml="പുരസ്കാരങ്ങൾ">Awards</a><a href="#press-media" data-en="Press &amp; Media" data-ml="പത്ര-മാധ്യമങ്ങൾ">Press &amp; Media</a><a href="#talents" data-en="Talents" data-ml="കഴിവുകൾ">Talents</a><a href="#gallery" data-en="Gallery" data-ml="ചിത്രശാല">Gallery</a>
   </nav>
   <button class="lang" id="langToggle" type="button">മലയാളം</button>
 </div></header>
@@ -64,14 +64,14 @@ footer{background:#2f2428;color:#f5eee6;padding:35px 0;text-align:center}footer 
 </div></section>
 
 <section id="about"><div class="wrap">
-  <div class="section-head"><div class="eyebrow">Her journey · അവളുടെ യാത്ര</div><h2 data-en="About Varadha" data-ml="വരദയെക്കുറിച്ച്">About Varadha</h2><p data-en="A curious mind with a love for words and creative expression." data-ml="അക്ഷരങ്ങളെയും സർഗ്ഗാത്മക ആവിഷ്കാരങ്ങളെയും സ്നേഹിക്കുന്ന കൗതുകമുള്ള മനസ്സ്.">A curious mind with a love for words and creative expression.</p></div>
+  <div class="section-head"><div class="eyebrow" data-en="Her journey" data-ml="അവളുടെ യാത്ര">Her journey</div><h2 data-en="About Varadha" data-ml="വരദയെക്കുറിച്ച്">About Varadha</h2><p data-en="A curious mind with a love for words and creative expression." data-ml="അക്ഷരങ്ങളെയും സർഗ്ഗാത്മക ആവിഷ്കാരങ്ങളെയും സ്നേഹിക്കുന്ന കൗതുകമുള്ള മനസ്സ്.">A curious mind with a love for words and creative expression.</p></div>
   <div class="about-grid">
-    <div class="about-card">
-      <h3>English</h3>
+    <div class="about-card en-only">
+      <h3 data-en="English" data-ml="മലയാളം">English</h3>
       <p>Varadha R.P. is a young Malayalam writer from Thiruvananthapuram, Kerala, India. She is the daughter of Pratheepan (Lalu), a native of Thozhukkal, Neyyattinkara, and Revathy, a native of Malayam, Malayinkeezhu. She loves reading, writing, imagination and storytelling. Her first published book marks an exciting milestone in her literary journey.</p>
       <p>Beyond writing, she enjoys book reviewing, radio jockeying, cartoon dubbing, dancing and public speaking. She is always curious to explore new ideas and express herself through words, voice and performance.</p>
     </div>
-    <div class="about-card malayalam" lang="ml">
+    <div class="about-card malayalam ml-only" lang="ml">
       <h3>മലയാളം</h3>
       <p>തിരുവനന്തപുരം സ്വദേശിനിയായ വരദ ആർ.പി., നെയ്യാറ്റിൻകര തൊഴുക്കൽ സ്വദേശിയായ പ്രതീപന്റെയും (ലാലു) മലയിൻകീഴ് മലയം സ്വദേശിനിയായ രേവതിയുടെയും മകളാണ്. എഴുത്തിനെയും വായനയെയും ഭാവനയെയും കഥപറച്ചിലിനെയും ഏറെ സ്നേഹിക്കുന്ന ഒരു യുവ മലയാളം എഴുത്തുകാരിയാണ് വരദ. ആദ്യ പുസ്തകത്തിന്റെ പ്രസിദ്ധീകരണം അവളുടെ സാഹിത്യയാത്രയിലെ മനോഹരമായൊരു നാഴികക്കല്ലാണ്.</p>
       <p>ബുക്ക് റിവ്യൂ, റേഡിയോ ജോക്കി, കാർട്ടൂൺ ഡബ്ബിംഗ്, നൃത്തം, പ്രസംഗം തുടങ്ങിയ മേഖലകളിൽ വരദ സജീവമായി പങ്കെടുക്കുകയും തന്റെ കഴിവ് തെളിയിക്കുകയും ചെയ്തിട്ടുണ്ട്. വിവിധ വേദികളിലെ പങ്കാളിത്തത്തിലൂടെ ഈ മേഖലകളിൽ തന്റെ പ്രതിഭ പ്രകടിപ്പിക്കാനും വരദയ്ക്ക് കഴിഞ്ഞിട്ടുണ്ട്.</p>
@@ -80,16 +80,16 @@ footer{background:#2f2428;color:#f5eee6;padding:35px 0;text-align:center}footer 
 </div></section>
 
 <section class="book-section" id="book"><div class="wrap">
-  <div class="section-head"><div class="eyebrow">Books & publications · പുസ്തകങ്ങൾ</div><h2 data-en="Her First Book" data-ml="ആദ്യ പുസ്തകം">Her First Book · ആദ്യ പുസ്തകം</h2></div>
+  <div class="section-head"><div class="eyebrow" data-en="Books &amp; publications" data-ml="പുസ്തകങ്ങളും പ്രസിദ്ധീകരണങ്ങളും">Books &amp; publications</div><h2 data-en="Her First Book" data-ml="ആദ്യ പുസ്തകം">Her First Book</h2></div>
   <div class="book-grid">
     <img class="book-cover" src="book-cover.webp?v=20261221" alt="Cover of Varadha's Malayalam book">
     <div class="book-copy">
-      <span class="tag">Malayalam · മലയാളം</span>
-      <h3 class="malayalam" lang="ml">ഊഞ്ഞാലുകുട്ടിയുടെ ഉമ്മിണിക്കാര്യങ്ങൾ</h3>
+      <span class="tag" data-en="Malayalam" data-ml="മലയാളം">Malayalam</span>
+      <h3 class="malayalam ml-only" lang="ml">ഊഞ്ഞാലുകുട്ടിയുടെ ഉമ്മിണിക്കാര്യങ്ങൾ</h3>
       <p data-en="A special milestone in Varadha's journey as a young author. The book celebrates her imagination and love of storytelling." data-ml="യുവ എഴുത്തുകാരിയായ വരദയുടെ യാത്രയിലെ സവിശേഷമായൊരു നാഴികക്കല്ല്. ഭാവനയുടെയും കഥപറച്ചിലിനോടുള്ള ഇഷ്ടത്തിന്റെയും അടയാളമാണ് ഈ പുസ്തകം.">A special milestone in Varadha's journey as a young author. The book celebrates her imagination and love of storytelling.</p>
-      <p class="malayalam" lang="ml">ഭാവനയും കഥകളും വായനക്കാരുമായി പങ്കുവെക്കുന്ന വരദയുടെ ആദ്യ പുസ്തകം.</p>
+      <p class="malayalam ml-only" lang="ml">ഭാവനയും കഥകളും വായനക്കാരുമായി പങ്കുവെക്കുന്ന വരദയുടെ ആദ്യ പുസ്തകം.</p>
       <p data-en="Published by Mind Publications and released on 19 June 2024, Reading Day, by the then Chief Minister of Kerala, Shri Pinarayi Vijayan." data-ml="മൈൻഡ് പബ്ലിക്കേഷൻസ് പ്രസിദ്ധീകരിച്ച ഈ പുസ്തകം 2024 ജൂൺ 19-ന് വായനാദിനത്തിൽ അന്നത്തെ കേരള മുഖ്യമന്ത്രി ശ്രീ. പിണറായി വിജയൻ പ്രകാശനം ചെയ്തു.">Published by Mind Publications and released on 19 June 2024, Reading Day, by the then Chief Minister of Kerala, Shri Pinarayi Vijayan.</p>
-      <p class="malayalam" lang="ml"><strong>പ്രസാധകർ:</strong> മൈൻഡ് പബ്ലിക്കേഷൻസ്</p>
+      <p class="malayalam ml-only" lang="ml"><strong>പ്രസാധകർ:</strong> മൈൻഡ് പബ്ലിക്കേഷൻസ്</p>
     </div>
   </div>
   <div class="gallery" style="margin-top:32px">
@@ -98,17 +98,17 @@ footer{background:#2f2428;color:#f5eee6;padding:35px 0;text-align:center}footer 
   </div>
   <div class="section-head" style="margin-top:64px">
     <h2 data-en="Second Book" data-ml="രണ്ടാമത്തെ പുസ്തകം">Second Book · രണ്ടാമത്തെ പുസ്തകം</h2>
-    <h2 class="malayalam" lang="ml">കൂട്ട്</h2>
+    <h2 class="malayalam ml-only" lang="ml">കൂട്ട്</h2>
     <p data-en="Varadha's second book, launched at the Sharjah International Book Fair on 9 November 2026." data-ml="വരദയുടെ രണ്ടാമത്തെ പുസ്തകമായ കൂട്ട് 2026 നവംബർ 9-ന് ഷാർജ അന്താരാഷ്ട്ര പുസ്തകോത്സവത്തിൽ പ്രകാശനം ചെയ്തു.">Varadha's second book, launched at the Sharjah International Book Fair on 9 November 2026.</p>
   </div>
   <div class="book-grid">
     <img class="book-cover" src="Koott.jpg" alt="Cover of Koottu, Varadha R.P.'s second Malayalam book">
     <div class="book-copy">
       <span class="tag">Malayalam · മലയാളം</span>
-      <h3 class="malayalam" lang="ml">കൂട്ട്</h3>
+      <h3 class="malayalam ml-only" lang="ml">കൂട്ട്</h3>
       <p data-en="Koottu is Varadha R.P.'s second book, presented to readers at the Sharjah International Book Fair." data-ml="വരദ ആർ.പി.യുടെ രണ്ടാമത്തെ പുസ്തകമാണ് കൂട്ട്. ഷാർജ അന്താരാഷ്ട്ര പുസ്തകോത്സവത്തിൽ വായനക്കാർക്കായി ഈ പുസ്തകം പ്രകാശനം ചെയ്തു.">Koottu is Varadha R.P.'s second book, presented to readers at the Sharjah International Book Fair.</p>
-      <p class="malayalam" lang="ml">വരദയുടെ സാഹിത്യയാത്രയിലെ മറ്റൊരു മനോഹരമായ അധ്യായം.</p>
-      <p class="malayalam" lang="ml"><strong>പ്രസാധകർ:</strong> സൈകതം ബുക്സ് (Saikatham Books)</p>
+      <p class="malayalam ml-only" lang="ml">വരദയുടെ സാഹിത്യയാത്രയിലെ മറ്റൊരു മനോഹരമായ അധ്യായം.</p>
+      <p class="malayalam ml-only" lang="ml"><strong>പ്രസാധകർ:</strong> സൈകതം ബുക്സ് (Saikatham Books)</p>
     </div>
   </div>
   <div class="gallery" style="margin-top:32px">
@@ -133,11 +133,11 @@ footer{background:#2f2428;color:#f5eee6;padding:35px 0;text-align:center}footer 
 </div></section>
 
 <section id="achievements"><div class="wrap">
-  <div class="section-head"><div class="eyebrow">Proud moments · അഭിമാന നിമിഷങ്ങൾ</div><h2 data-en="Awards & Recognition" data-ml="പുരസ്കാരങ്ങളും അംഗീകാരങ്ങളും">Awards & Recognition</h2></div>
+  <div class="section-head"><div class="eyebrow" data-en="Proud moments" data-ml="അഭിമാന നിമിഷങ്ങൾ">Proud moments</div><h2 data-en="Awards & Recognition" data-ml="പുരസ്കാരങ്ങളും അംഗീകാരങ്ങളും">Awards & Recognition</h2></div>
   <div class="award-copy" style="max-width:850px;margin:0 auto 28px;text-align:center">
     <span class="tag">09 August 2026</span>
-    <h3>Kerala Bala Sahithya Academy – Balapratibha Award</h3>
-    <h3 class="malayalam" lang="ml">കേരള ബാലസാഹിത്യ അക്കാദമി – ബാലപ്രതിഭാ പുരസ്കാരം</h3>
+    <h3 data-en="Kerala Bala Sahithya Academy – Balapratibha Award" data-ml="കേരള ബാലസാഹിത്യ അക്കാദമി – ബാലപ്രതിഭാ പുരസ്കാരം">Kerala Bala Sahithya Academy – Balapratibha Award</h3>
+    <h3 class="malayalam ml-only" lang="ml">കേരള ബാലസാഹിത്യ അക്കാദമി – ബാലപ്രതിഭാ പുരസ്കാരം</h3>
     <p data-en="Proud moments of Varadha R.P. receiving the Balapratibha Award from the Kerala Children’s Literature Academy at Changampuzha Mandiram, Kerala Sahitya Akademi, Thrissur." data-ml="വരദ ആർ.പി. കേരള ബാലസാഹിത്യ അക്കാദമിയുടെ ബാലപ്രതിഭാ അവാർഡ് ഏറ്റുവാങ്ങുന്ന അഭിമാന നിമിഷങ്ങൾ. ചങ്ങമ്പുഴ മന്ദിരം, കേരള സാഹിത്യ അക്കാദമി, തൃശ്ശൂർ.">Proud moments of Varadha R.P. receiving the Balapratibha Award from the Kerala Children’s Literature Academy at Changampuzha Mandiram, Kerala Sahitya Akademi, Thrissur.</p>
   </div>
   <div class="award-gallery">
@@ -149,8 +149,8 @@ footer{background:#2f2428;color:#f5eee6;padding:35px 0;text-align:center}footer 
 
   <div class="award-copy" style="max-width:850px;margin:42px auto 28px;text-align:center">
     <span class="tag">01 January 2025</span>
-    <h3>Kalabhavan Mani Seva Samithi Award – Niravu 2025</h3>
-    <h3 class="malayalam" lang="ml">കലാഭവൻ മണി സേവനസമിതി അവാർഡ് – നിറവ് 2025</h3>
+    <h3 data-en="Kalabhavan Mani Seva Samithi Award – Niravu 2025" data-ml="കലാഭവൻ മണി സേവനസമിതി അവാർഡ് – നിറവ് 2025">Kalabhavan Mani Seva Samithi Award – Niravu 2025</h3>
+    <h3 class="malayalam ml-only" lang="ml">കലാഭവൻ മണി സേവനസമിതി അവാർഡ് – നിറവ് 2025</h3>
     <p data-en="Varadha receiving the Kalabhavan Mani Seva Samithi Award at the Niravu 2025 Award Night on 1 January 2025." data-ml="2025 ജനുവരി 1-ന് നടന്ന നിറവ് 2025 അവാർഡ് നൈറ്റിൽ വരദ കലാഭവൻ മണി സേവനസമിതി അവാർഡ് ഏറ്റുവാങ്ങിയ അഭിമാന നിമിഷങ്ങൾ.">Varadha receiving the Kalabhavan Mani Seva Samithi Award at the Niravu 2025 Award Night on 1 January 2025.</p>
   </div>
   <div class="award-gallery kalabhavan-gallery">
@@ -162,7 +162,7 @@ footer{background:#2f2428;color:#f5eee6;padding:35px 0;text-align:center}footer 
 
 <section id="press-media"><div class="wrap">
   <div class="section-head">
-    <div class="eyebrow">Press &amp; Media Coverage · മാധ്യമശ്രദ്ധ</div>
+    <div class="eyebrow" data-en="Press &amp; Media Coverage" data-ml="പത്ര-മാധ്യമ ശ്രദ്ധ">Press &amp; Media Coverage</div>
     <h2 data-en="Newspaper & Magazine Features" data-ml="പത്ര-മാസികാ വിശേഷങ്ങൾ">Newspaper & Magazine Features</h2>
     <p data-en="Newspaper and magazine coverage featuring Varadha's reading journey, literary interests and public appearances." data-ml="വരദയുടെ വായനയാത്രയും സാഹിത്യ താൽപ്പര്യങ്ങളും പൊതുവേദികളിലെ സാന്നിധ്യവും ഉൾപ്പെടുത്തിയ പത്ര-മാസികാ വാർത്തകൾ.">Newspaper and magazine coverage featuring Varadha's reading journey, literary interests and public appearances.</p>
   </div>
@@ -203,25 +203,25 @@ footer{background:#2f2428;color:#f5eee6;padding:35px 0;text-align:center}footer 
     </video>
   </div>
   <div class="award-copy" style="max-width:850px;margin:26px auto 0;text-align:center">
-    <p class="malayalam" lang="ml">വരദയുടെ കുഞ്ഞു ലൈബ്രറിയിലേക്ക് പുസ്തകങ്ങൾ എത്തിച്ചുനൽകിയ യൂസഫലി സാറിനും ലുലു ഗ്രൂപ്പിനും ഒരായിരം നന്ദി. ഈ സ്നേഹവും കരുതലും വരദയുടെ വായനയാത്രയ്ക്ക് എന്നും പ്രചോദനമായിരിക്കും.</p>
+    <p class="malayalam ml-only" lang="ml">വരദയുടെ കുഞ്ഞു ലൈബ്രറിയിലേക്ക് പുസ്തകങ്ങൾ എത്തിച്ചുനൽകിയ യൂസഫലി സാറിനും ലുലു ഗ്രൂപ്പിനും ഒരായിരം നന്ദി. ഈ സ്നേഹവും കരുതലും വരദയുടെ വായനയാത്രയ്ക്ക് എന്നും പ്രചോദനമായിരിക്കും.</p>
     <p><a href="https://www.facebook.com/reel/833890216082459" target="_blank" rel="noopener">Watch the story – Video 1</a> · <a href="https://www.facebook.com/reel/1567172608418182" target="_blank" rel="noopener">Video 2</a> · <a href="https://www.facebook.com/share/p/1KwT9SXBAA/" target="_blank" rel="noopener">Facebook post</a> · <a href="https://www.facebook.com/reel/1385425556267017" target="_blank" rel="noopener">Video 3</a></p>
   </div>
 </div></section>
 
 <section id="talents"><div class="wrap">
-  <div class="section-head"><div class="eyebrow">Creative interests · സർഗ്ഗാത്മക താൽപ്പര്യങ്ങൾ</div><h2 data-en="Many ways to express" data-ml="കഴിവുകളുടെ വൈവിധ്യം">Many ways to express</h2></div>
+  <div class="section-head"><div class="eyebrow" data-en="Creative interests" data-ml="സർഗ്ഗാത്മക താൽപ്പര്യങ്ങൾ">Creative interests</div><h2 data-en="Many ways to express" data-ml="കഴിവുകളുടെ വൈവിധ്യം">Many ways to express</h2></div>
   <div class="skills">
-    <div class="skill"><div class="symbol">📚</div><h3>Reading & Writing</h3><p class="malayalam" lang="ml">വായനയും എഴുത്തും</p></div>
-    <div class="skill"><div class="symbol">🎙️</div><h3>Radio Jockey</h3><p class="malayalam" lang="ml">റേഡിയോ ജോക്കി</p></div>
-    <div class="skill"><div class="symbol">🎧</div><h3>Cartoon Dubbing</h3><p class="malayalam" lang="ml">കാർട്ടൂൺ ഡബ്ബിംഗ്</p></div>
-    <div class="skill"><div class="symbol">💃</div><h3>Dancing</h3><p class="malayalam" lang="ml">നൃത്തം</p></div>
-    <div class="skill"><div class="symbol">📖</div><h3>Book Reviewing</h3><p class="malayalam" lang="ml">പുസ്തക നിരൂപണം</p></div>
-    <div class="skill"><div class="symbol">🎤</div><h3>Public Speaking</h3><p class="malayalam" lang="ml">പ്രസംഗം</p></div>
+    <div class="skill"><div class="symbol">📚</div><h3 data-en="Reading &amp; Writing" data-ml="വായനയും എഴുത്തും">Reading &amp; Writing</h3><p class="malayalam ml-only" lang="ml">വായനയും എഴുത്തും</p></div>
+    <div class="skill"><div class="symbol">🎙️</div><h3 data-en="Radio Jockey" data-ml="റേഡിയോ ജോക്കി">Radio Jockey</h3><p class="malayalam ml-only" lang="ml">റേഡിയോ ജോക്കി</p></div>
+    <div class="skill"><div class="symbol">🎧</div><h3 data-en="Cartoon Dubbing" data-ml="കാർട്ടൂൺ ഡബ്ബിംഗ്">Cartoon Dubbing</h3><p class="malayalam ml-only" lang="ml">കാർട്ടൂൺ ഡബ്ബിംഗ്</p></div>
+    <div class="skill"><div class="symbol">💃</div><h3 data-en="Dancing" data-ml="നൃത്തം">Dancing</h3><p class="malayalam ml-only" lang="ml">നൃത്തം</p></div>
+    <div class="skill"><div class="symbol">📖</div><h3 data-en="Book Reviewing" data-ml="പുസ്തക നിരൂപണം">Book Reviewing</h3><p class="malayalam ml-only" lang="ml">പുസ്തക നിരൂപണം</p></div>
+    <div class="skill"><div class="symbol">🎤</div><h3 data-en="Public Speaking" data-ml="പ്രസംഗം">Public Speaking</h3><p class="malayalam ml-only" lang="ml">പ്രസംഗം</p></div>
   </div>
 </div></section>
 
 <section id="gallery" style="background:#f1e9df"><div class="wrap">
-  <div class="section-head"><div class="eyebrow">Moments & memories · ഓർമ്മച്ചിത്രങ്ങൾ</div><h2 data-en="Gallery" data-ml="ചിത്രശാല">Gallery</h2></div>
+  <div class="section-head"><div class="eyebrow" data-en="Moments &amp; memories" data-ml="ഓർമ്മച്ചിത്രങ്ങൾ">Moments &amp; memories</div><h2 data-en="Gallery" data-ml="ചിത്രശാല">Gallery</h2></div>
   <div class="gallery">
     <img src="dance-performance-1.webp" alt="Varadha performing a traditional dance">
     <img src="dance-performance-2.webp" alt="Varadha in dance costume">
@@ -232,19 +232,25 @@ footer{background:#2f2428;color:#f5eee6;padding:35px 0;text-align:center}footer 
   </div>
 </div></section>
 
-<div class="quote"><blockquote class="malayalam" lang="ml">“ഓരോ പുസ്തകവും പുതിയൊരു ലോകമാണ്. ഓരോ വാക്കും പുതിയൊരു സ്വപ്നത്തിന്റെ തുടക്കമാണ്.”</blockquote><p>Every book opens a new world. Every word begins a new dream.</p></div>
+<div class="quote"><blockquote class="malayalam ml-only" lang="ml">“ഓരോ പുസ്തകവും പുതിയൊരു ലോകമാണ്. ഓരോ വാക്കും പുതിയൊരു സ്വപ്നത്തിന്റെ തുടക്കമാണ്.”</blockquote><p data-en="Every book opens a new world. Every word begins a new dream." data-ml="ഓരോ പുസ്തകവും പുതിയൊരു ലോകം തുറക്കുന്നു. ഓരോ വാക്കും പുതിയൊരു സ്വപ്നത്തിന് തുടക്കമാകുന്നു.">Every book opens a new world. Every word begins a new dream.</p></div>
 </main>
-<footer><div class="wrap"><strong>Varadha R.P. · വരദ</strong><p>Young Author · Reader · Creative Performer</p><p>Thiruvananthapuram, Kerala, India</p><p>© <span id="year"></span> Varadha R.P. · A family-managed portfolio</p></div></footer>
+<footer><div class="wrap"><strong>Varadha R.P. · വരദ</strong><p data-en="Young Author · Reader · Creative Performer" data-ml="യുവ എഴുത്തുകാരി · വായനക്കാരി · കലാപ്രതിഭ">Young Author · Reader · Creative Performer</p><p data-en="Thiruvananthapuram, Kerala, India" data-ml="തിരുവനന്തപുരം, കേരളം, ഇന്ത്യ">Thiruvananthapuram, Kerala, India</p><p>© <span id="year"></span> Varadha R.P. · A family-managed portfolio</p></div></footer>
 <script>
 let lang='en';
 const btn=document.getElementById('langToggle');
-btn.addEventListener('click',()=>{
-  lang=lang==='en'?'ml':'en';
+function setLanguage(nextLang){
+  lang=nextLang;
   document.documentElement.lang=lang;
-  document.querySelectorAll('[data-en]').forEach(el=>{el.textContent=el.dataset[lang]});
-  document.querySelectorAll('.about-card').forEach((el,i)=>el.classList.toggle('hidden',lang==='ml'?i===0:i===1));
+  document.querySelectorAll('[data-en][data-ml]').forEach(el=>{
+    el.textContent=el.dataset[lang];
+  });
   btn.textContent=lang==='en'?'മലയാളം':'English';
-});
+  document.querySelectorAll('.about-card').forEach(el=>{
+    el.classList.toggle('hidden', (lang==='en' && el.classList.contains('ml-only')) || (lang==='ml' && el.classList.contains('en-only')));
+  });
+}
+btn.addEventListener('click',()=>setLanguage(lang==='en'?'ml':'en'));
+setLanguage('en');
 document.getElementById('year').textContent=new Date().getFullYear();
 </script>
 </body></html>
