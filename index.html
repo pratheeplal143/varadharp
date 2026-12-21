@@ -40,6 +40,13 @@ footer{background:#2f2428;color:#f5eee6;padding:35px 0;text-align:center}footer 
 .hidden{display:none!important}.ml-only{display:none!important}html[lang="ml"] .en-only{display:none!important}html[lang="ml"] .ml-only{display:block!important}html[lang="en"] .ml-only{display:none!important}
 @media(max-width:760px){.nav{align-items:flex-start;flex-wrap:wrap}nav{order:3;width:100%;gap:12px;font-size:.8rem}.hero{padding:45px 0}.hero-grid,.about-grid,.book-grid,.award{grid-template-columns:1fr}.hero h1{font-size:clamp(2.15rem,8vw,3.5rem)}.portrait-frame{max-width:340px}.portrait{height:430px}.book-grid{max-width:500px}.book-cover{max-height:360px}.skills{grid-template-columns:repeat(2,1fr)}.gallery{grid-template-columns:repeat(2,1fr)}.gallery img{height:190px}section{padding:58px 0}}
 @media(max-width:420px){.skills{grid-template-columns:1fr 1fr}.gallery{grid-template-columns:1fr 1fr}.gallery img{height:155px}}
+
+.photo-viewer{position:fixed;inset:0;z-index:1000;background:rgba(20,14,17,.92);display:none;align-items:center;justify-content:center;padding:24px}
+.photo-viewer.open{display:flex}.photo-viewer img{max-width:min(94vw,1400px);max-height:88vh;width:auto;height:auto;object-fit:contain;border-radius:8px;box-shadow:0 18px 60px #0008}
+.photo-viewer button{position:absolute;border:1px solid #ffffff88;background:#30242a;color:#fff;border-radius:50%;width:42px;height:42px;font-size:24px;cursor:pointer}
+.photo-viewer .close-viewer{top:18px;right:18px}.photo-viewer .prev-viewer{left:18px;top:50%;transform:translateY(-50%)}.photo-viewer .next-viewer{right:18px;top:50%;transform:translateY(-50%)}
+.gallery img,.award-gallery img,.portrait-frame img,.book-grid img{cursor:zoom-in}
+@media(max-width:600px){.photo-viewer{padding:12px}.photo-viewer img{max-width:96vw;max-height:82vh}.photo-viewer .prev-viewer{left:8px}.photo-viewer .next-viewer{right:8px}}
 </style>
 </head>
 <body>
@@ -232,6 +239,12 @@ footer{background:#2f2428;color:#f5eee6;padding:35px 0;text-align:center}footer 
 
 <div class="quote"><blockquote class="malayalam ml-only" lang="ml">“ഓരോ പുസ്തകവും പുതിയൊരു ലോകമാണ്. ഓരോ വാക്കും പുതിയൊരു സ്വപ്നത്തിന്റെ തുടക്കമാണ്.”</blockquote><p data-en="Every book opens a new world. Every word begins a new dream." data-ml="ഓരോ പുസ്തകവും പുതിയൊരു ലോകം തുറക്കുന്നു. ഓരോ വാക്കും പുതിയൊരു സ്വപ്നത്തിന് തുടക്കമാകുന്നു.">Every book opens a new world. Every word begins a new dream.</p></div>
 </main>
+<div class="photo-viewer" id="photoViewer" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button class="close-viewer" id="closeViewer" type="button" aria-label="Close">×</button>
+  <button class="prev-viewer" id="prevViewer" type="button" aria-label="Previous photo">‹</button>
+  <img id="viewerImage" alt="">
+  <button class="next-viewer" id="nextViewer" type="button" aria-label="Next photo">›</button>
+</div>
 <footer><div class="wrap"><strong>Varadha R.P. · വരദ</strong><p><a href="https://www.facebook.com/share/1CViBu3yBD/" target="_blank" rel="noopener noreferrer" style="display:inline-block;margin:10px 0;padding:9px 18px;border:1px solid #d5c5c4;border-radius:24px;color:#f5eee6" data-en="Visit Varadha on Facebook" data-ml="വരദയുടെ ഫേസ്ബുക്ക് പേജ് സന്ദർശിക്കുക">വരദയുടെ ഫേസ്ബുക്ക് പേജ് സന്ദർശിക്കുക</a></p><p data-en="Young Author · Reader · Creative Performer" data-ml="യുവ എഴുത്തുകാരി · വായനക്കാരി · കലാപ്രതിഭ">Young Author · Reader · Creative Performer</p><p data-en="Thiruvananthapuram, Kerala, India" data-ml="തിരുവനന്തപുരം, കേരളം, ഇന്ത്യ">Thiruvananthapuram, Kerala, India</p><p>© <span id="year"></span> Varadha R.P. · A family-managed portfolio</p></div></footer>
 <script>
 let lang='ml';
@@ -250,5 +263,38 @@ function setLanguage(nextLang){
 btn.addEventListener('click',()=>setLanguage(lang==='en'?'ml':'en'));
 setLanguage('ml');
 document.getElementById('year').textContent=new Date().getFullYear();
+const photoViewer=document.getElementById('photoViewer');
+const viewerImage=document.getElementById('viewerImage');
+const photoItems=Array.from(document.querySelectorAll('.gallery img,.award-gallery img,.portrait-frame img,.book-grid img'));
+let activePhoto=0;
+function showPhoto(index){
+  activePhoto=(index+photoItems.length)%photoItems.length;
+  const source=photoItems[activePhoto];
+  viewerImage.src=source.currentSrc||source.src;
+  viewerImage.alt=source.alt||'Varadha photo';
+}
+photoItems.forEach((photo,index)=>{
+  photo.addEventListener('click',()=>{
+    showPhoto(index);
+    photoViewer.classList.add('open');
+    document.body.style.overflow='hidden';
+  });
+});
+function closePhotoViewer(){
+  photoViewer.classList.remove('open');
+  document.body.style.overflow='';
+  viewerImage.removeAttribute('src');
+}
+document.getElementById('closeViewer').addEventListener('click',closePhotoViewer);
+document.getElementById('prevViewer').addEventListener('click',()=>showPhoto(activePhoto-1));
+document.getElementById('nextViewer').addEventListener('click',()=>showPhoto(activePhoto+1));
+photoViewer.addEventListener('click',event=>{if(event.target===photoViewer)closePhotoViewer()});
+document.addEventListener('keydown',event=>{
+  if(!photoViewer.classList.contains('open'))return;
+  if(event.key==='Escape')closePhotoViewer();
+  if(event.key==='ArrowLeft')showPhoto(activePhoto-1);
+  if(event.key==='ArrowRight')showPhoto(activePhoto+1);
+});
+
 </script>
 </body></html>
