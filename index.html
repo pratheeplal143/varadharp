@@ -236,7 +236,7 @@ footer{background:#2f2428;color:#f5eee6;padding:35px 0;text-align:center}footer 
 </main>
 <footer><div class="wrap"><strong>Varadha R.P. · വരദ</strong><p data-en="Young Author · Reader · Creative Performer" data-ml="യുവ എഴുത്തുകാരി · വായനക്കാരി · കലാപ്രതിഭ">Young Author · Reader · Creative Performer</p><p data-en="Thiruvananthapuram, Kerala, India" data-ml="തിരുവനന്തപുരം, കേരളം, ഇന്ത്യ">Thiruvananthapuram, Kerala, India</p><p>© <span id="year"></span> Varadha R.P. · A family-managed portfolio</p></div></footer>
 <script>
-let lang='en';
+let lang='ml';
 const btn=document.getElementById('langToggle');
 function setLanguage(nextLang){
   lang=nextLang;
@@ -250,7 +250,7 @@ function setLanguage(nextLang){
   });
 }
 btn.addEventListener('click',()=>setLanguage(lang==='en'?'ml':'en'));
-setLanguage('en');
+setLanguage('ml');
 document.getElementById('year').textContent=new Date().getFullYear();
 </script>
 </body></html>
