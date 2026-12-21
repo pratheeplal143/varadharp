@@ -31,7 +31,7 @@ h1{font-size:clamp(2.5rem,5vw,4.5rem);line-height:1.04;color:var(--wine);margin:
 section{padding:76px 0}.section-head{text-align:center;margin:0 auto 38px;max-width:700px}.eyebrow{color:var(--gold);font:700 .72rem Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase}.section-head h2{font-size:2.3rem;color:var(--wine);margin:8px 0}.section-head p{color:var(--muted);margin:0}
 .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}.about-card{background:white;padding:30px;border:1px solid #eee5d9;border-radius:14px;box-shadow:0 12px 35px #4b30300b}.about-card h3{color:var(--wine);margin-top:0}.about-card p{color:#655b59}
 .book-section{background:#f1e9df}.book-grid{display:grid;grid-template-columns:300px 1fr;gap:42px;align-items:center;max-width:850px;margin:auto}.book-cover{width:100%;max-height:430px;object-fit:contain;filter:drop-shadow(0 15px 18px #30202530);border-radius:4px}.book-copy h3{font-size:1.8rem;color:var(--wine);margin:0 0 10px}.tag{display:inline-block;color:var(--wine);background:#ead9d8;padding:5px 11px;border-radius:30px;font:600 .75rem Arial,sans-serif}
-.award{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}.award img{width:100%;height:290px;object-fit:cover;border-radius:12px}.award-copy{background:white;padding:28px;border-left:4px solid var(--gold);border-radius:8px}.award-copy h3{color:var(--wine);font-size:1.45rem;margin:0 0 10px}
+.award{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}.award img{width:100%;height:290px;object-fit:cover;border-radius:12px}.award-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:850px;margin:0 auto}.award-gallery img{width:100%;height:300px;object-fit:cover;border-radius:12px;box-shadow:0 8px 22px #30202518}.award-copy{background:white;padding:28px;border-left:4px solid var(--gold);border-radius:8px}.award-copy h3{color:var(--wine);font-size:1.45rem;margin:0 0 10px}
 .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.skill{background:white;padding:22px;border:1px solid #eee5d9;border-radius:12px;text-align:center}.skill .symbol{font-size:1.8rem}.skill h3{color:var(--wine);font-size:1.05rem;margin:8px 0 2px}.skill p{font-size:.9rem;color:var(--muted);margin:0}
 .gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:850px;margin-left:auto;margin-right:auto}.gallery img{width:100%;height:250px;object-fit:cover;border-radius:10px;transition:transform .25s}.gallery img:hover{transform:translateY(-4px)}
 .quote{background:var(--wine);color:#fff;text-align:center;padding:58px 20px}.quote blockquote{max-width:800px;margin:auto;font-size:clamp(1.4rem,3vw,2.2rem);line-height:1.5}.quote p{color:#ead8d5;margin:12px 0 0}
@@ -119,14 +119,17 @@ footer{background:#2f2428;color:#f5eee6;padding:35px 0;text-align:center}footer 
 
 <section id="achievements"><div class="wrap">
   <div class="section-head"><div class="eyebrow">Proud moments · അഭിമാന നിമിഷങ്ങൾ</div><h2 data-en="Awards & Recognition" data-ml="പുരസ്കാരങ്ങളും അംഗീകാരങ്ങളും">Awards & Recognition</h2></div>
-  <div class="award">
-    <img src="book-launch-event.webp" alt="Varadha at a public book event">
-    <div class="award-copy">
-      <span class="tag">2026</span>
-      <h3>Kerala Bala Sahithya Academy – Balapratibha Award</h3>
-      <h3 class="malayalam" lang="ml">കേരള ബാലസാഹിത്യ അക്കാദമി – ബാലപ്രതിഭാ പുരസ്കാരം</h3>
-      <p data-en="A proud recognition of Varadha's literary talent and creative contribution. A memorable milestone in her journey as a young writer." data-ml="വരദയുടെ സാഹിത്യപ്രതിഭയ്ക്കും സർഗ്ഗാത്മക സംഭാവനയ്ക്കും ലഭിച്ച അഭിമാനകരമായ അംഗീകാരം. യുവ എഴുത്തുകാരിയായുള്ള യാത്രയിലെ മറക്കാനാവാത്ത നിമിഷം.">A proud recognition of Varadha's literary talent and creative contribution. A memorable milestone in her journey as a young writer.</p>
-    </div>
+  <div class="award-copy" style="max-width:850px;margin:0 auto 28px;text-align:center">
+    <span class="tag">09 August 2026</span>
+    <h3>Kerala Bala Sahithya Academy – Balapratibha Award</h3>
+    <h3 class="malayalam" lang="ml">കേരള ബാലസാഹിത്യ അക്കാദമി – ബാലപ്രതിഭാ പുരസ്കാരം</h3>
+    <p data-en="Proud moments of Varadha R.P. receiving the Balapratibha Award from the Kerala Children’s Literature Academy at Changampuzha Mandiram, Kerala Sahitya Akademi, Thrissur." data-ml="വരദ ആർ.പി. കേരള ബാലസാഹിത്യ അക്കാദമിയുടെ ബാലപ്രതിഭാ അവാർഡ് ഏറ്റുവാങ്ങുന്ന അഭിമാന നിമിഷങ്ങൾ. ചങ്ങമ്പുഴ മന്ദിരം, കേരള സാഹിത്യ അക്കാദമി, തൃശ്ശൂർ.">Proud moments of Varadha R.P. receiving the Balapratibha Award from the Kerala Children’s Literature Academy at Changampuzha Mandiram, Kerala Sahitya Akademi, Thrissur.</p>
+  </div>
+  <div class="award-gallery">
+    <img src="award-varadha-portrait.webp" alt="Varadha holding her Kerala Bala Sahithya Academy Balapratibha Award">
+    <img src="award-ceremony-seated.webp" alt="Varadha attending the Kerala Bala Sahithya Academy award ceremony">
+    <img src="award-ceremony-stage.webp" alt="Varadha receiving the Balapratibha Award on stage">
+    <img src="award-ceremony-poster.webp" alt="Kerala Bala Sahithya Academy award ceremony poster">
   </div>
 </div></section>
 
